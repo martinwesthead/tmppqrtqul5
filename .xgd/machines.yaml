@@ -1,0 +1,6 @@
+machines:
+  23966ae5:
+    hostname: nyx
+    ip: 10.168.168.3
+    registered_at: '2026-06-28T01:12:47Z'
+    remote_branch: xgd-working-23966ae5
